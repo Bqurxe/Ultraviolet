@@ -17,6 +17,7 @@
 	"type": "module",
 	"scripts": {
 		"build": "node build.js",
+		"build:pages": "npm run build && node scripts/assemble-pages.js",
 		"dev": "node build.js --dev",
 		"prepack": "npm run build",
 		"format": "prettier --config .prettierrc.js --write .",
